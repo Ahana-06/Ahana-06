@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Custom Chibi Mascot -->
-<img src="./mascot.png" width="200" alt="Ahana Mascot" />
+<!-- Custom Animated Mascot -->
+<img src="./mascot.gif" width="260" alt="Ahana Mascot" />
 
 <!-- Soft Lavender & Sky Blue Typing Subheader -->
 <a href="https://git.io/typing-svg">
