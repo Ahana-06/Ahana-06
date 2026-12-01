@@ -1,30 +1,53 @@
+<!-- Monochrome Animated Wave Header -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:3f3f46&height=170&section=header&text=Hi,%20I'm%20Ahana!&fontSize=40&fontColor=ffffff&animation=fadeIn)
+
+<!-- Animated Typing Subtitle -->
 <div align="center">
-
-<!-- Custom Animated Mascot -->
-<img src="./mascot.gif" width="260" alt="Ahana Mascot" />
-
-<!-- Soft Lavender & Sky Blue Typing Subheader -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=B4A7D6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ahana+%E2%9C%A8;AI+%26+ML+Developer;Full-Stack+Web+Builder" alt="Typing SVG" />
-</a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=A1A1AA&center=true&vCenter=true&width=500&lines=Fueled+by+iced+coffee+%26+code;Building+cool+projects+on+the+web;Always+learning+something+new" alt="Typing SVG" />
+</div>
 
 <br/>
 
-**☁️ AI/ML Engineer | 🌸 Full-Stack Developer**
+<!-- Custom Animated Character (Right) + About Me (Left) -->
+<img align="right" width="270" src="./coding-girl.gif" alt="Ahana walking and coding" />
 
-</div>
+### ✨ About Me
+- 🔭 Currently working on **[Your Current Project]**
+- 🌱 Learning **[Tech Stack / Language]**
+- 💬 Ask me about **[Your Skills]**
+- 📫 Reach me at **[Your Email]**
+- ⚡ Fun fact: **[Something about you]**
+
+<br clear="right"/>
 
 ---
 
-### 👩‍💻 About Me
-* 🔭 Currently building **AI agents, RAG systems, and full-stack web apps**
-* ⚙️ Stack: **Python, FastAPI, Flask, Go, SQL**, and modern frontend templates
-* 🌱 Exploring autonomous workflows and clean, minimalist UI design
-
----
-
-### 🐾 Activity & Contribution Walker
+### 🎧 Currently Vibing To
 <div align="center">
-  <!-- Contribution Snake Animation -->
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_ID&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_ID&cover_image=true&theme=novatorem&show_offline=true&background_color=18181b&interchange=true" alt="Spotify Now Playing" />
+  </a>
 </div>
+
+---
+
+### 🛠️ Tech Stack
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=white" />
+</div>
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ahana-06&show_icons=true&theme=monochrome&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahana-06&layout=compact&theme=monochrome&hide_border=true" />
+</div>
+
+<!-- Monochrome Animated Wave Footer -->
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:3f3f46&height=90&section=footer)
