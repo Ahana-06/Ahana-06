@@ -12,11 +12,7 @@
 <img align="right" width="270" src="./coding-girl.gif" alt="Ahana walking and coding" />
 
 ### ✨ About Me
-- 🔭 Currently working on **[Your Current Project]**
-- 🌱 Learning **[Tech Stack / Language]**
-- 💬 Ask me about **[Your Skills]**
-- 📫 Reach me at **[Your Email]**
-- ⚡ Fun fact: **[Something about you]**
+-Teaching machines how to learn while still trying to learn my own syllabus.
 
 <br clear="right"/>
 
