@@ -3,7 +3,7 @@
 
 <!-- Styled Terminal Typing Box -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=F472B6&background=18181B&center=true&vCenter=true&width=580&height=65&lines=2nd+Year+BSc+CS+(AI+%26+ML)+Student+%E2%9C%A8;Fueled+by+iced+coffee+%26+neural+networks+%E2%98%95;Teaching+machines+how+to+learn+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=F472B6&background=18181B&center=true&vCenter=true&width=580&height=65&lines=BSc+CS+(AI+%26+ML)+Student+%E2%9C%A8;Fueled+by+iced+coffee+%26+neural+networks+%E2%98%95;Teaching+machines+how+to+learn+%F0%9F%A4%96" alt="Typing SVG" />
 </div>
 
 <!-- Glowing Pink-Lavender Accent Bar -->
