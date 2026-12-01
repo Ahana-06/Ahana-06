@@ -1,5 +1,5 @@
-<!-- Glowing Pink-to-Violet Animated Wave Header -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:FF5DA2,35:F472B6,70:C084FC,100:9333EA&height=180&section=header&text=Hi,%20I'm%20Ahana!&fontSize=42&fontColor=ffffff&animation=twinkling)
+<!-- Moving Ocean-Like Wave Header -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:090d16,30:1e1b4b,65:6d28d9,85:c084fc,100:f472b6&height=185&section=header&text=Hi,%20I'm%20Ahana!&fontSize=42&fontColor=ffffff&animation=twinkling)
 
 <!-- Styled Terminal Typing Box -->
 <div align="center">
