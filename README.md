@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Soft Pastel Cute Mascot GIF (Drop your chosen pastel sky-blue/lavender chibi GIF into assets/mascot.gif or keep this default) -->
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5tM3I2bXl4b2x1N3N6b2g4a3R2cW96b2g4a3R2cW96b2g4a3R2/3o7TKSjRrfIPjeiVyM/giphy.gif" width="320" alt="Cute Mascot" />
+<!-- Cute Animated GitHub Mascot -->
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="160" alt="Cute Mascot" />
 
 <!-- Soft Lavender & Sky Blue Typing Subheader -->
 <a href="https://git.io/typing-svg">
@@ -25,6 +25,6 @@
 
 ### 🐾 Activity & Contribution Walker
 <div align="center">
-  <!-- Soft Lavender & Pink Contribution Snake Animation -->
+  <!-- Contribution Snake Animation -->
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
