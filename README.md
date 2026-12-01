@@ -1,10 +1,15 @@
-<!-- Pink & Lavender Animated Wave Header -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:D8B4FE,100:A78BFA&height=175&section=header&text=Hi,%20I'm%20Ahana!&fontSize=42&fontColor=ffffff&animation=twinkling)
+<!-- Glowing Pink-to-Violet Animated Wave Header -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:FF5DA2,35:F472B6,70:C084FC,100:9333EA&height=180&section=header&text=Hi,%20I'm%20Ahana!&fontSize=42&fontColor=ffffff&animation=twinkling)
 
-<!-- Lavender-Pink Animated Typing Subtitle -->
+<!-- Styled Terminal Typing Box -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=E879F9&center=true&vCenter=true&width=540&lines=2nd+Year+BSc+CS+(AI+%26+ML)+Student;Fueled+by+iced+coffee+%26+neural+networks;Teaching+machines+how+to+learn" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=F472B6&background=18181B&center=true&vCenter=true&width=580&height=65&lines=2nd+Year+BSc+CS+(AI+%26+ML)+Student+%E2%9C%A8;Fueled+by+iced+coffee+%26+neural+networks+%E2%98%95;Teaching+machines+how+to+learn+%F0%9F%A4%96" alt="Typing SVG" />
 </div>
+
+<!-- Glowing Pink-Lavender Accent Bar -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F472B6,50:C084FC,100:9333EA&height=4&section=header&animation=scaleIn" width="60%" />
+</p>
 
 <!-- Centered Animation Right Under "Hi, I'm Ahana!" -->
 <p align="center">
@@ -18,7 +23,7 @@
 
 ```python
 ahana = {
-    "degree": "BSc Computer Science (AI & ML) — 2nd Year",
+    "degree": "BSc Computer Science (AI & ML)",
     "fuel": "Iced Coffee ☕",
     "currently_learning": ["Machine Learning", "Python", "Data Structures"],
     "vibe": "Training models & debugging at 2 AM"
