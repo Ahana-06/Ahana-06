@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Cute Animated GitHub Mascot -->
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="160" alt="Cute Mascot" />
+<!-- Custom Chibi Mascot -->
+<img src="./mascot.png" width="200" alt="Ahana Mascot" />
 
 <!-- Soft Lavender & Sky Blue Typing Subheader -->
 <a href="https://git.io/typing-svg">
