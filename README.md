@@ -18,6 +18,16 @@
 
 ---
 
+### 🐾 Activity & Contribution Walker
+
+<div align="center">
+
+<!-- Contribution Snake Animation -->
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
 ### ✨ About Me
 > *"Teaching machines how to learn while still trying to learn my own syllabus."*
 
